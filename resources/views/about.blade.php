@@ -1,9 +1,12 @@
-@extends('layouts.app')
-
-@section('title', 'Sobre mí')
-
-@section('content')
-    <h2>Sobre mí</h2>
-    <p>Hola, soy Jhoe. Me apasiona el desarrollo web con Laravel, React y la automatización de procesos.</p>
-    <p>Este proyecto es parte de mi aprendizaje continuo. ¡Gracias por visitarlo!</p>
-@endsection
+<!DOCTYPE html> 
+<html lang="es"> 
+<head> 
+   <meta charset="UTF-8"> 
+   <title>Acerca de</title> 
+</head> 
+<body> 
+   <h1>Acerca de Mi Lista Personal</h1> 
+   <p>Proyecto educativo creado con Laravel para aprender el patrón MVC y la arquitectura de un framework PHP moderno.</p> 
+   <p><a href="{{ route('tareas.index') }}">Volver al inicio</a></p> 
+</body> 
+</html>
